@@ -96,7 +96,7 @@ class TransportStreamAccessor {
         timestampUs ? timestampUs : getCurrentClockTimeMicroseconds(), baseTimestampUs_);
   }
 
-  uint64_t getBaseTimestamp() {
+  uint64_t getBaseTimestamp() const {
     return baseTimestampUs_;
   }
 

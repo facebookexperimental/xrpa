@@ -49,7 +49,7 @@ class IObjectCollection {
 
   virtual void setDirty(const ObjectUuid& objectId, uint64_t fieldsChanged) = 0;
 
-  int32_t getId() {
+  int32_t getId() const {
     return collectionId_;
   }
 

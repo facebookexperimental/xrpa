@@ -282,11 +282,11 @@ class FooTypeLocal : public Xrpa::DataStoreObject {
     collection_->setDirty(getXrpaId(), FooTypeReader::revBChangedBit);
   }
 
-  int getRevA() {
+  int getRevA() const {
     return localRevA;
   }
 
-  float getRevB() {
+  float getRevB() const {
     return localRevB;
   }
 
@@ -547,11 +547,11 @@ class OutboundFooType : public Xrpa::DataStoreObject {
     collection_->setDirty(getXrpaId(), FooTypeReader::bChangedBit);
   }
 
-  int getA() {
+  int getA() const {
     return localA;
   }
 
-  float getB() {
+  float getB() const {
     return localB;
   }
 
@@ -718,7 +718,7 @@ class OutboundBarType : public Xrpa::DataStoreObject {
     collection_->setDirty(getXrpaId(), BarTypeReader::strChangedBit);
   }
 
-  uint64_t getC() {
+  uint64_t getC() const {
     return localC;
   }
 
