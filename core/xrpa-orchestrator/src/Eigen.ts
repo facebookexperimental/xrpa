@@ -60,7 +60,7 @@ const EigenQuaternion = {
 };
 
 export function useEigenTypes() {
-  addBuckDependency("//arvr/third-party/eigen:eigen3");
+  addBuckDependency("//arvr/third-party/eigen:eigen");
 
   mapType(Vector2, EigenVector2);
   mapType(UnitVector2, EigenVector2);
